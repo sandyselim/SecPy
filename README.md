@@ -19,11 +19,17 @@ automation, networking, file analysis, and log analysis.
 ## Technologies
 
 -Python
+
 -Networking
+
 -Regular Expressions
+
 -Cryptographic Hashing
+
 -File Processing
+
 -CLI
+
 -Unit Testing
 
 ## Installation
