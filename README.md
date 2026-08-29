@@ -28,10 +28,14 @@ Unit Testing
 
 ## Installation
 
-git clone https://github.com/YOUR_USERNAME/SecPy.git
+git clone https://github.com/sandyselim/SecPy.git
+
 cd SecPy
+
 python -m venv .venv
+
 .venv\Scripts\activate
+
 pip install -r requirements.txt
 
 ## Usage
