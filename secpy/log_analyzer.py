@@ -1,5 +1,6 @@
 import re
 from collections import Counter
+import logging
 
 FAILED_LOGIN_PATTERN= re.compile(
     r"LOGIN_FAILED user=(\S+)"
