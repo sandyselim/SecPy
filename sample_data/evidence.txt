@@ -1,0 +1,11 @@
+Security investigation sample.
+
+Connection observed from 192.0.2.15.
+
+The system attempted to access suspicious-example.test.
+
+Observed hash:
+0123456789abcdef0123456789abcdef
+
+Another connection was observed from:
+198.51.100.25.
